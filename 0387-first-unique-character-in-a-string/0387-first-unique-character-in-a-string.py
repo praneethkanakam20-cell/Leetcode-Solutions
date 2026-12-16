@@ -10,5 +10,3 @@ class Solution(object):
             if f[s[i]]==1:
                 return i
         return -1
-        
-        
