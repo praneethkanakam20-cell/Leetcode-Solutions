@@ -10,5 +10,3 @@ class Solution(object):
                 c+=f[r]
             f[r]=f.get(r,0)+1
         return c
-                
-        
