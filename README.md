@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/praneethkanakam20-cell/Leetcode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0224-basic-calculator](https://github.com/praneethkanakam20-cell/Leetcode-Solutions/tree/master/0224-basic-calculator) |
+| [0738-monotone-increasing-digits](https://github.com/praneethkanakam20-cell/Leetcode-Solutions/tree/master/0738-monotone-increasing-digits) |
 | [1248-count-number-of-nice-subarrays](https://github.com/praneethkanakam20-cell/Leetcode-Solutions/tree/master/1248-count-number-of-nice-subarrays) |
 ## String
 |  |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/praneethkanakam20-cell/Leetcode-Solutions/tree/master/0011-container-with-most-water) |
 | [0402-remove-k-digits](https://github.com/praneethkanakam20-cell/Leetcode-Solutions/tree/master/0402-remove-k-digits) |
+| [0738-monotone-increasing-digits](https://github.com/praneethkanakam20-cell/Leetcode-Solutions/tree/master/0738-monotone-increasing-digits) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/praneethkanakam20-cell/Leetcode-Solutions/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 ## Sorting
 |  |
