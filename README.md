@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/praneethkanakam20-cell/Leetcode-Solutions/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/praneethkanakam20-cell/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0238-product-of-array-except-self](https://github.com/praneethkanakam20-cell/Leetcode-Solutions/tree/master/0238-product-of-array-except-self) |
+| [0503-next-greater-element-ii](https://github.com/praneethkanakam20-cell/Leetcode-Solutions/tree/master/0503-next-greater-element-ii) |
 | [0525-contiguous-array](https://github.com/praneethkanakam20-cell/Leetcode-Solutions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/praneethkanakam20-cell/Leetcode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0735-asteroid-collision](https://github.com/praneethkanakam20-cell/Leetcode-Solutions/tree/master/0735-asteroid-collision) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/praneethkanakam20-cell/Leetcode-Solutions/tree/master/0155-min-stack) |
 | [0224-basic-calculator](https://github.com/praneethkanakam20-cell/Leetcode-Solutions/tree/master/0224-basic-calculator) |
 | [0402-remove-k-digits](https://github.com/praneethkanakam20-cell/Leetcode-Solutions/tree/master/0402-remove-k-digits) |
+| [0503-next-greater-element-ii](https://github.com/praneethkanakam20-cell/Leetcode-Solutions/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/praneethkanakam20-cell/Leetcode-Solutions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/praneethkanakam20-cell/Leetcode-Solutions/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/praneethkanakam20-cell/Leetcode-Solutions/tree/master/0853-car-fleet) |
@@ -71,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0402-remove-k-digits](https://github.com/praneethkanakam20-cell/Leetcode-Solutions/tree/master/0402-remove-k-digits) |
+| [0503-next-greater-element-ii](https://github.com/praneethkanakam20-cell/Leetcode-Solutions/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/praneethkanakam20-cell/Leetcode-Solutions/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/praneethkanakam20-cell/Leetcode-Solutions/tree/master/0853-car-fleet) |
 | [0901-online-stock-span](https://github.com/praneethkanakam20-cell/Leetcode-Solutions/tree/master/0901-online-stock-span) |
